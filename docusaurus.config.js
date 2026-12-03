@@ -168,8 +168,8 @@ const config = {
           },
         ],
         copyright: `Copyright © ${new Date().getFullYear()} Ratify Project. <br/>
-                    The Linux Foundation® (TLF) has registered trademarks and uses trademarks. 
-                    For a list of TLF trademarks, see <a href="https://www.linuxfoundation.org/trademark-usage/" target="_blank">Trademark Usage</a>.`
+                    Copyright Ratify a Series of LF Projects, LLC. 
+                    For website terms of use, trademark policy and other project policies, please see <a href="https://lfprojects.org/policies/" target="_blank">lfprojects.org/policies/</a>.`
       },
       prism: {
         theme: lightCodeTheme,
